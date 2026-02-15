@@ -1,0 +1,70 @@
+/* page center */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* card container */
+.app {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 18px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+  width: 320px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* title */
+.label {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* number display */
+.count {
+  font-size: 40px;
+  font-weight: bold;
+  color: #4facfe;
+  margin: 25px 0;
+  min-height: 50px;
+}
+
+/* button */
+.controls {
+  margin-top: 20px;
+}
+
+.btn_rand {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn_rand:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.25);
+}
+
+.btn_rand:active {
+  transform: scale(0.95);
+}
